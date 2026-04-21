@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact — Bob Jaalouk</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <video class="bg-video" autoplay muted loop playsinline>
+      <source src="assets/images/video2.mp4" type="video/mp4">
+    </video>
+    <div id="cursor-follower" class="cursor-follower"></div>
+    <header class="site-header">
+      <nav class="nav glass" data-sticky>
+        <a class="brand" href="index.html"><img src="assets/images/logo.png" alt="JAALOUK BOB" class="logo-img"></a>
+        <button id="hamburger" class="hamburger" aria-label="Open navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="press.html">Press Release</a></li>
+          <li><a href="testimonials.html">Happy Customers</a></li>
+          <li><a href="projects.html">Social Media Projects</a></li>
+          <li><a href="contact.html" class="cta">Contact Me</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <header class="page-header" data-reveal="left">
+        <h1>Contact Me</h1>
+        <p>Let's talk about your social media growth and verification needs.</p>
+      </header>
+
+      <section class="contact-section">
+        <form id="contact-form" class="contact-form" novalidate data-reveal="right">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+          <div class="field">
+            <button type="submit" class="btn primary">Send Message</button>
+          </div>
+          <div id="form-feedback" class="form-feedback" aria-live="polite"></div>
+        </form>
+      </section>
+
+    </main>
+
+    <footer class="site-footer container">
+      <div>© <span id="year"></span> Bob Jaalouk</div>
+      <div class="socials">
+        <a href="#" aria-label="Twitter"><lord-icon src="https://cdn.lordicon.com/slkvcfos.json" trigger="hover" colors="primary:#39ff9a" style="width:20px;height:20px"></lord-icon></a>
+        <a href="#" aria-label="Instagram"><lord-icon src="https://cdn.lordicon.com/hzlxlyre.json" trigger="hover" colors="primary:#39ff9a" style="width:20px;height:20px"></lord-icon></a>
+        <a href="#" aria-label="LinkedIn"><lord-icon src="https://cdn.lordicon.com/lyuxajnl.json" trigger="hover" colors="primary:#39ff9a" style="width:20px;height:20px"></lord-icon></a>
+      </div>
+    </footer>
+  </body>
+</html>
